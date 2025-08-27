@@ -1,0 +1,1 @@
+* 523b8db add initial project note to project_notes.txt
